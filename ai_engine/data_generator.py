@@ -28,7 +28,7 @@ def generate_data(num_samples = 5000):
                   return 2 
             
             # warning condition
-            elif cpu > 80 or ram > 80 or disk > 3000 or latency > 250:
+            elif cpu > 80 or ram > 80 or disk > 300 or latency > 250:
                   return 1
             
             # healthy condition
